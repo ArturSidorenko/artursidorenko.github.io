@@ -20,12 +20,9 @@ description: Стохастический анализ и финансовая �
 - **Полунепрерывность снизу функций Беллмана задачи стохастического оптимального управления с коническими ограничениями без предположения о семимартингальности.** А. П. Сидоренко. *Вестник Московского университета. Серия 1. Математика. Механика*, № 6, 9–18, 2026. DOI `10.55959/MSU0579-9368-1-67-6-2`. [Полный текст (PDF)](http://vestnik.math.msu.su/issues/2026/6/02.pdf)
 - **Перенос Скорохода в конической модели рынка.** А. П. Сидоренко. *Теория вероятностей и её применения*, 71(1), 65–77, 2026. [Русский оригинал](https://www.mathnet.ru/rus/tvp5806) · [Английский перевод](https://doi.org/10.1137/S0040585X97T992756) · [arXiv](https://arxiv.org/abs/2509.04608)
 - **Rates of Convergence of CTRWs to Generalised Fractional Evolutions.** V. N. Kolokoltsov, A. P. Sidorenko. *Moscow University Computational Mathematics and Cybernetics*, 50(S1), S46–S50, 2026. [Журнал](https://doi.org/10.3103/S0278641926700196)
+- **Весовые оценки производных для решений уравнений Колмогорова.** А. П. Сидоренко, В. Н. Колокольцов. *Труды Математического института имени В. А. Стеклова*. Принята к печати. [Страница журнала](https://www.mathnet.ru/rus/tm4580) · [arXiv:2610.13241](https://arxiv.org/abs/2610.13241)
 - **An Axiomatic Viewpoint on the Rogers–Veraart and Suzuki–Elsinger Models of Systemic Risk.** Y. M. Kabanov, A. P. Sidorenko. *Информатика и её применения*, 17(1), 11–17, 2023. [Math-Net.Ru](https://www.mathnet.ru/eng/ia824) · [DOI](https://doi.org/10.14357/19922264230102)
 - **A State Space Filtering-Based Approach for Price Prediction.** A. Belyakov, A. Kurbatskii, A. Sidorenko. *Advances in Systems Science and Applications*, 23(4), 8–17, 2023. [Статья и PDF](https://ijassa.ipu.ru/index.php/ijassa/article/view/1492) · [Код](https://github.com/ArturSidorenko/Subspace_method)
-
-### Принято к печати
-
-- **Весовые оценки производных для решений уравнений Колмогорова.** А. П. Сидоренко, В. Н. Колокольцов. *Труды Математического института имени В. А. Стеклова*. [Страница журнала](https://www.mathnet.ru/rus/tm4580) · [arXiv:2610.13241](https://arxiv.org/abs/2610.13241)
 
 ### Препринты
 

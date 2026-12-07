@@ -21,12 +21,9 @@ I earned my specialist degree at the Faculty of Mechanics and Mathematics, Lomon
 - **Lower semicontinuity of the Bellman functions of a stochastic optimal control problem with conic constraints without the semimartingale assumption.** A. P. Sidorenko. *Lomonosov Mathematics and Mechanics Journal*, no. 6, 9–18, 2026. DOI `10.55959/MSU0579-9368-1-67-6-2`. [Full text in Russian (PDF)](http://vestnik.math.msu.su/issues/2026/6/02.pdf)
 - **Skorokhod transition in the conic market model.** A. P. Sidorenko. *Theory of Probability & Its Applications*, 71(1), 49–58, 2026. [English translation](https://doi.org/10.1137/S0040585X97T992756) · [Russian original](https://www.mathnet.ru/rus/tvp5806) · [arXiv](https://arxiv.org/abs/2509.04608)
 - **Rates of Convergence of CTRWs to Generalised Fractional Evolutions.** V. N. Kolokoltsov, A. P. Sidorenko. *Moscow University Computational Mathematics and Cybernetics*, 50(S1), S46–S50, 2026. [Journal](https://doi.org/10.3103/S0278641926700196)
+- **Weighted derivative estimates for Kolmogorov equations.** A. P. Sidorenko, V. N. Kolokoltsov. *Trudy Matematicheskogo Instituta imeni V. A. Steklova*. Accepted for publication. [Journal record](https://www.mathnet.ru/eng/tm4580) · [arXiv:2610.13241](https://arxiv.org/abs/2610.13241)
 - **An Axiomatic Viewpoint on the Rogers–Veraart and Suzuki–Elsinger Models of Systemic Risk.** Y. M. Kabanov, A. P. Sidorenko. *Informatics and its Applications*, 17(1), 11–17, 2023. [Math-Net.Ru](https://www.mathnet.ru/eng/ia824) · [DOI](https://doi.org/10.14357/19922264230102)
 - **A State Space Filtering-Based Approach for Price Prediction.** A. Belyakov, A. Kurbatskii, A. Sidorenko. *Advances in Systems Science and Applications*, 23(4), 8–17, 2023. [Article and PDF](https://ijassa.ipu.ru/index.php/ijassa/article/view/1492) · [Code](https://github.com/ArturSidorenko/Subspace_method)
-
-### Accepted for publication
-
-- **Weighted derivative estimates for Kolmogorov equations.** A. P. Sidorenko, V. N. Kolokoltsov. *Trudy Matematicheskogo Instituta imeni V. A. Steklova*. [Journal record](https://www.mathnet.ru/eng/tm4580) · [arXiv:2610.13241](https://arxiv.org/abs/2610.13241)
 
 ### Preprints
 
