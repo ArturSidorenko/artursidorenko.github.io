@@ -1,0 +1,7 @@
+theme: jekyll-theme-minimal
+lang: ru
+title: Артур Сидоренко
+description: Artur Sidorenko · Стохастический анализ и финансовая математика · Москва
+show_downloads: false
+exclude:
+  - README.md
