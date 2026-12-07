@@ -12,8 +12,6 @@ I study stochastic control and mathematical finance, focusing on the stability o
 
 I earned my specialist degree at the Faculty of Mechanics and Mathematics, Lomonosov Moscow State University (MSU), where I studied stochastic analysis with Yuri Kabanov. I am a senior scientific coordinator at the Vega Institute Foundation and a research intern at HSE University’s International Laboratory of Stochastic Analysis and Its Applications. [HSE profile (in Russian)](https://www.hse.ru/org/persons/1046643128/) · [Math-Net.Ru](https://www.mathnet.ru/eng/person196620) · [ORCID](https://orcid.org/0009-0003-2563-5387)
 
-I have worked with Yuri Kabanov’s group on stochastic optimal control in finance and insurance since 2024. In December 2024 I joined Vasily Kolokoltsov’s group to study discrete approximations of time-fractional diffusions. From 2022 to 2024 I worked with Rostislav Berezovskiy’s group on optimal stopping and control in automated market makers. [Vega research groups](https://vega-education.org/research) · [Decentralized finance group](https://vega-education.org/page30439383.html)
-
 [Publications](#publications) · [Teaching](#teaching) · [Talks](#talks) · [Software](#software)
 
 ## Publications
