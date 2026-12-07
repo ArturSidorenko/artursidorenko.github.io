@@ -1,0 +1,49 @@
+{% assign lang = page.lang | default: site.lang %}
+{% if lang == 'en' %}
+  {% assign home = '/en/' %}
+  {% assign language_label = 'Language' %}
+  {% assign github_label = 'GitHub profile' %}
+{% else %}
+  {% assign home = '/' %}
+  {% assign language_label = 'Язык' %}
+  {% assign github_label = 'Профиль на GitHub' %}
+{% endif %}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | default: site.title | escape }}</title>
+    {% seo title=false %}
+    <link rel="alternate" hreflang="ru" href="{{ '/' | absolute_url }}">
+    <link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">
+    <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.github.build_revision }}">
+    <style>
+      .languages { margin-bottom: 1rem; }
+      .languages a { display: inline-block; padding: .35em .15em; }
+      .languages [aria-current="page"] { color: #222; font-weight: bold; }
+    </style>
+    {% include head-custom.html %}
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <nav class="languages" aria-label="{{ language_label }}">
+          <a href="{{ '/' | relative_url }}" lang="ru" hreflang="ru" aria-label="Русский"{% if lang == 'ru' %} aria-current="page"{% endif %}>RU</a>
+          <span aria-hidden="true">/</span>
+          <a href="{{ '/en/' | relative_url }}" lang="en" hreflang="en" aria-label="English"{% if lang == 'en' %} aria-current="page"{% endif %}>EN</a>
+        </nav>
+        <h1><a href="{{ home | relative_url }}">{{ page.title | default: site.title | escape }}</a></h1>
+        <p>{{ page.description | default: site.description | escape }}</p>
+        <p class="view"><a href="{{ site.github.owner_url }}">{{ github_label }}</a></p>
+      </header>
+      <section role="main">
+        {{ content }}
+      </section>
+      <footer>
+        <p><small>GitHub Pages · {% if lang == 'en' %}Theme{% else %}Тема{% endif %} <a href="https://github.com/pages-themes/minimal">Minimal</a></small></p>
+      </footer>
+    </div>
+  </body>
+</html>
